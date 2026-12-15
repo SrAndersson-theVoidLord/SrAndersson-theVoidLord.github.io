@@ -2,10 +2,10 @@
 
 Name: 		Lucas Nicolas Greco
 Version:  1.0
-Author:		Nazar Miller (millerDigitalDesign)
-Portfolio:  https://themeforest.net/user/millerdigitaldesign/portfolio?ref=MillerDigitalDesign
+Author:		Lucas Nicolas Greco
+Portfolio:  https://srandersson-thevoidlord.github.io/
 
-p.s. I am available for Freelance hire (UI design, web development). mail: miller.themes@gmail.com
+
 
 ------------------------------------------- */
 /*--------------------------------------------
@@ -2867,3 +2867,191 @@ body {
 
 
 /*# sourceMappingURL=style.css.map */
+/* ==========================================================
+   PALETA OSCURA PERSONALIZADA
+   Ajustes para reproducir el aspecto de la captura de Dark Reader.
+   Se mantienen intactos los verdes originales de textos e iconos.
+   ========================================================== */
+.art-app {
+  background: #000000;
+}
+
+.art-app .art-mobile-top-bar,
+.art-app .art-app-wrapper .art-app-container .art-info-bar,
+.art-app .art-app-wrapper .art-app-container .art-menu-bar {
+  background: #05050b;
+}
+
+.art-app .art-app-wrapper {
+  background: #000000;
+}
+
+.art-info-bar .art-header,
+.art-menu-bar .art-language-change {
+  background: linear-gradient(159deg, #05050b 0%, #070710 100%);
+}
+
+.art-card,
+.art-service-icon-box,
+.art-price,
+.art-testimonial,
+.art-timeline-content,
+.art-blog-card .art-post-description,
+.art-pagination,
+footer {
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+}
+
+.art-banner-back {
+  background: rgba(5, 5, 11, 0.94);
+}
+
+.art-banner .art-banner-overlay {
+  background-image: linear-gradient(
+    90deg,
+    rgba(9, 9, 18, 0.98) 0%,
+    rgba(9, 10, 17, 0.91) 48%,
+    rgba(5, 12, 10, 0.72) 100%
+  );
+}
+
+.art-banner .art-banner-overlay.art-side-overlay {
+  background-image: linear-gradient(
+    90deg,
+    rgba(9, 9, 18, 0.98) 0%,
+    rgba(9, 10, 17, 0.88) 48%,
+    rgba(5, 12, 10, 0) 100%
+  );
+}
+
+
+/* ==========================================================
+   AJUSTES ADICIONALES - TIMELINE, BOTONES E IDIOMAS
+   ========================================================== */
+
+/* Tarjetas de trayectoria académica y experiencia */
+.art-timeline .art-timeline-content {
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+}
+
+.art-timeline .art-timeline-content:after {
+  background-color: #0b0c12;
+}
+
+.art-timeline .art-timeline-content .art-card-header .art-right-side .art-date {
+  color: #38ff63;
+  background: #05050b;
+  border: 1px solid rgba(0, 255, 173, 0.22);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.art-timeline .art-timeline-item .art-timeline-mark {
+  background: #090a10;
+}
+
+.art-timeline::before {
+  background: #151720;
+}
+
+/* Botones generales: acabado oscuro con acento verde */
+.art-btn {
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.38);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+.art-btn:hover {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+}
+
+/* Fondo y botones del selector de idioma en la barra lateral */
+/* El contenedor social original tenía height: 50px y padding lateral,
+   por eso recortaba el selector al colocarlo dentro. */
+.art-info-bar .art-ls-social {
+  display: block;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: transparent;
+  box-shadow: none;
+}
+
+.art-info-bar .art-language-change {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12px 15px 14px;
+  background: linear-gradient(159deg, #05050b 0%, #070710 100%);
+  border-top: 1px solid rgba(0, 255, 173, 0.16);
+}
+
+.art-info-bar .art-language-change label {
+  display: block;
+  margin: 0 0 8px;
+  color: #38ff63;
+}
+
+.art-info-bar .art-language-change #button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+
+.art-info-bar .art-language-change #button button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  margin: 0;
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.32);
+  border-radius: 3px;
+  padding: 5px 9px;
+  font-size: 11px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+.art-info-bar .art-language-change #button button:hover,
+.art-info-bar .art-language-change #button button:focus-visible {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+  outline: none;
+}
+
+/* ==========================================================
+   V4 - EVITAR QUE EL SELECTOR DE IDIOMA TAPE EL BOTON DESCARGAR CV
+   El pie de idiomas permanece fijo abajo; el contenido desplazable
+   reserva el espacio real que ocupa para que el CV pueda verse.
+   ========================================================== */
+.art-info-bar .art-ls-social {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  z-index: 999;
+}
+
+.art-app .art-app-wrapper .art-app-container .art-info-bar .art-info-bar-frame .art-scroll-frame .scroll-content {
+  padding-bottom: 110px;
+}
+
+.art-info-bar .art-links-frame {
+  padding-bottom: 15px;
+}
