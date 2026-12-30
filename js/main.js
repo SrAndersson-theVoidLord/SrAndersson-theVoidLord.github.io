@@ -2,10 +2,7 @@
 
 Name: 		Lucas Nicolas Greco
 Version:  1.0
-Author:		Nazar Miller (millerDigitalDesign)
-Portfolio:  https://themeforest.net/user/millerdigitaldesign/portfolio?ref=MillerDigitalDesign
 
-p.s. I am available for Freelance hire (UI design, web development). mail: miller.themes@gmail.com
 
 ------------------------------------------- */
 
@@ -34,6 +31,56 @@ $(function() {
     damping: 0.05,
     renderByPixel: true,
     continuousScrolling: true,
+  });
+
+  // Main navigation: keep the menu pinned to the top of the main scroll
+  // viewport once the user has scrolled past its original position.
+  // Smooth Scrollbar moves its content with transforms, so we compensate
+  // with an equal translateY rather than relying on position: sticky.
+  const mainScrollFrame = document.querySelector('#scrollbar');
+  const mainScrollbar = mainScrollFrame ? Scrollbar.get(mainScrollFrame) : null;
+  const mainNavigationWrap = document.querySelector('.art-main-navigation-wrap');
+
+  if (mainScrollbar && mainNavigationWrap) {
+    const frameTop = mainScrollFrame.getBoundingClientRect().top;
+    const navigationStart = mainNavigationWrap.getBoundingClientRect().top - frameTop + mainScrollbar.offset.y;
+
+    mainNavigationWrap.style.willChange = 'transform';
+    mainNavigationWrap.style.position = 'relative';
+
+    mainScrollbar.addListener(function(status) {
+      const pinned = status.offset.y >= navigationStart;
+      const translateY = pinned ? status.offset.y - navigationStart : 0;
+      mainNavigationWrap.style.transform = 'translate3d(0, ' + translateY + 'px, 0)';
+      mainNavigationWrap.classList.toggle('is-pinned', pinned);
+    });
+  }
+
+  // Main navigation: use the custom Smooth Scrollbar instance instead of
+  // native hash scrolling, which would not move this custom scroll frame.
+  document.addEventListener('click', function(event) {
+    const link = event.target.closest('.art-main-navigation-link');
+    if (!link) return;
+
+    const targetSelector = link.getAttribute('href');
+    if (!targetSelector || targetSelector.charAt(0) !== '#') return;
+
+    const target = document.querySelector(targetSelector);
+    const scrollFrame = document.querySelector('#scrollbar');
+    const scrollbar = scrollFrame ? Scrollbar.get(scrollFrame) : null;
+    if (!target || !scrollbar) return;
+
+    event.preventDefault();
+    scrollbar.scrollIntoView(target, {
+      alignToTop: true,
+      onlyScrollIfNeeded: false,
+      offsetTop: 88,
+      damping: 0.08
+    });
+
+    document.querySelectorAll('.art-main-navigation-link').forEach(function(item) {
+      item.classList.toggle('is-active', item === link);
+    });
   });
 
   // page loading
@@ -300,7 +347,7 @@ $(function() {
       bar.setText(Math.round(bar.value() * 100) + ' %');
     }
   });
-  
+
   bar.animate(.90);
   //C#
   var bar = new ProgressBar.Line(lineprog9, {
@@ -351,7 +398,23 @@ $(function() {
       bar.setText(Math.round(bar.value() * 100) + ' %');
     }
   });
-  
+   bar.animate(.70);
+   
+  //Lua
+  var bar = new ProgressBar.Line(lineprog12, {
+    strokeWidth: 1.72,
+    easing: 'easeInOut',
+    duration: 1400,
+    delay: 3200,
+    trailWidth: 1.72,
+    svgStyle: {
+      width: '100%',
+      height: '100%'
+    },
+    step: (state, bar) => {
+      bar.setText(Math.round(bar.value() * 100) + ' %');
+    }
+  });
   bar.animate(.30);
 
   // Contact form
