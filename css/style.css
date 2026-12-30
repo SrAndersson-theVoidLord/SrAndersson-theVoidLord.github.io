@@ -2867,3 +2867,581 @@ body {
 
 
 /*# sourceMappingURL=style.css.map */
+/* ==========================================================
+   PALETA OSCURA PERSONALIZADA
+   Ajustes para reproducir el aspecto de la captura de Dark Reader.
+   Se mantienen intactos los verdes originales de textos e iconos.
+   ========================================================== */
+.art-app {
+  background: #000000;
+}
+
+.art-app .art-mobile-top-bar,
+.art-app .art-app-wrapper .art-app-container .art-info-bar,
+.art-app .art-app-wrapper .art-app-container .art-menu-bar {
+  background: #05050b;
+}
+
+.art-app .art-app-wrapper {
+  background: #000000;
+}
+
+.art-info-bar .art-header,
+.art-menu-bar .art-language-change {
+  background: linear-gradient(159deg, #05050b 0%, #070710 100%);
+}
+
+.art-card,
+.art-service-icon-box,
+.art-price,
+.art-testimonial,
+.art-timeline-content,
+.art-blog-card .art-post-description,
+.art-pagination,
+footer {
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+}
+
+.art-banner-back {
+  background: rgba(5, 5, 11, 0.94);
+}
+
+.art-banner .art-banner-overlay {
+  background-image: linear-gradient(
+    90deg,
+    rgba(9, 9, 18, 0.98) 0%,
+    rgba(9, 10, 17, 0.91) 48%,
+    rgba(5, 12, 10, 0.72) 100%
+  );
+}
+
+.art-banner .art-banner-overlay.art-side-overlay {
+  background-image: linear-gradient(
+    90deg,
+    rgba(9, 9, 18, 0.98) 0%,
+    rgba(9, 10, 17, 0.88) 48%,
+    rgba(5, 12, 10, 0) 100%
+  );
+}
+
+
+/* ==========================================================
+   AJUSTES ADICIONALES - TIMELINE, BOTONES E IDIOMAS
+   ========================================================== */
+
+/* Tarjetas de trayectoria académica y experiencia */
+.art-timeline .art-timeline-content {
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+}
+
+.art-timeline .art-timeline-content:after {
+  background-color: #0b0c12;
+}
+
+.art-timeline .art-timeline-content .art-card-header .art-right-side .art-date {
+  color: #38ff63;
+  background: #05050b;
+  border: 1px solid rgba(0, 255, 173, 0.22);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.art-timeline .art-timeline-item .art-timeline-mark {
+  background: #090a10;
+}
+
+.art-timeline::before {
+  background: #151720;
+}
+
+/* Botones generales: acabado oscuro con acento verde */
+.art-btn {
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.38);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+.art-btn:hover {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+}
+
+/* Fondo y botones del selector de idioma en la barra lateral */
+/* El contenedor social original tenía height: 50px y padding lateral,
+   por eso recortaba el selector al colocarlo dentro. */
+.art-info-bar .art-ls-social {
+  display: block;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: transparent;
+  box-shadow: none;
+}
+
+.art-info-bar .art-language-change {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12px 15px 14px;
+  background: linear-gradient(159deg, #05050b 0%, #070710 100%);
+  border-top: 1px solid rgba(0, 255, 173, 0.16);
+}
+
+.art-info-bar .art-language-change label {
+  display: block;
+  margin: 0 0 8px;
+  color: #38ff63;
+}
+
+.art-info-bar .art-language-change #button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+
+.art-info-bar .art-language-change #button button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  margin: 0;
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.32);
+  border-radius: 3px;
+  padding: 5px 9px;
+  font-size: 11px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+.art-info-bar .art-language-change #button button:hover,
+.art-info-bar .art-language-change #button button:focus-visible {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+  outline: none;
+}
+
+/* ==========================================================
+   V4 - EVITAR QUE EL SELECTOR DE IDIOMA TAPE EL BOTON DESCARGAR CV
+   El pie de idiomas permanece fijo abajo; el contenido desplazable
+   reserva el espacio real que ocupa para que el CV pueda verse.
+   ========================================================== */
+.art-info-bar .art-ls-social {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  z-index: 999;
+}
+
+.art-app .art-app-wrapper .art-app-container .art-info-bar .art-info-bar-frame .art-scroll-frame .scroll-content {
+  padding-bottom: 110px;
+}
+
+.art-info-bar .art-links-frame {
+  padding-bottom: 15px;
+}
+
+
+/* ==========================================================
+   V5 - NAVEGACION PRINCIPAL
+   Ubicada debajo del banner y compatible con Smooth Scrollbar.
+   ========================================================== */
+.art-main-navigation-wrap {
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.art-main-navigation-wrap.is-pinned {
+  z-index: 1000;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background: rgba(5, 5, 11, 0.97);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+}
+
+.art-main-navigation {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 7px 10px;
+  background: linear-gradient(159deg, #05050b 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.28);
+  border-radius: 3px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.art-main-navigation-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 0;
+  min-height: 32px;
+  padding: 6px 12px;
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.30);
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.art-main-navigation-link:hover,
+.art-main-navigation-link:focus-visible,
+.art-main-navigation-link.is-active {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+  box-shadow: inset 0 0 10px rgba(0, 255, 173, 0.08);
+  text-decoration: none;
+  outline: none;
+}
+
+#about,
+#background,
+#dev,
+#contact {
+  scroll-margin-top: 18px;
+}
+
+@media (max-width: 575px) {
+  .art-main-navigation {
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 8px;
+  }
+
+  .art-main-navigation-link {
+    flex: 1 1 calc(50% - 7px);
+    white-space: normal;
+    padding: 7px 6px;
+    font-size: 11px;
+  }
+}
+
+
+/* ==========================================================
+   V7 - AJUSTES DE NAVEGACION, TITULOS Y DESCARGA DEL CV
+   ========================================================== */
+
+/* Navegacion: botones mas redondeados y tipografia mas legible */
+.art-main-navigation {
+  border-radius: 12px;
+}
+
+.art-main-navigation-link {
+  min-height: 38px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+/* Dejar espacio debajo del menu fijado para que los titulos
+   de cada seccion no queden ocultos al navegar. */
+#about,
+#background,
+#dev,
+#contact {
+  scroll-margin-top: 88px;
+}
+
+/* CV fijo en el pie de la barra lateral, justo encima de idiomas. */
+.art-info-bar .art-ls-social {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+
+.art-info-bar .art-cv-download-frame {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 15px 8px;
+  background: linear-gradient(159deg, #05050b 0%, #070710 100%);
+}
+
+.art-info-bar .art-cv-download {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 12px;
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.38);
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.art-info-bar .art-cv-download:hover,
+.art-info-bar .art-cv-download:focus-visible {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+  box-shadow: inset 0 0 10px rgba(0, 255, 173, 0.08);
+  text-decoration: none;
+  outline: none;
+}
+
+
+/* El footer fijo ahora contiene CV + selector de idiomas. */
+.art-app .art-app-wrapper .art-app-container .art-info-bar .art-info-bar-frame .art-scroll-frame .scroll-content {
+  padding-bottom: 165px;
+}
+
+@media (max-width: 575px) {
+  .art-main-navigation-link {
+    font-size: 13px;
+    border-radius: 9px;
+  }
+}
+
+
+/* ==========================================================
+   V8 - SELECTOR DE IDIOMA EN EL EXTREMO INFERIOR DERECHO
+   El botón Descargar CV permanece en el pie de la barra lateral.
+   ========================================================== */
+.art-info-bar .art-ls-social {
+  display: block;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.art-info-bar .art-cv-download-frame {
+  width: 100%;
+  padding: 10px 15px 8px;
+  background: linear-gradient(159deg, #05050b 0%, #070710 100%);
+}
+
+/* Ya no hay selector de idiomas en el pie lateral: reservar solo el espacio del CV. */
+.art-app .art-app-wrapper .art-app-container .art-info-bar .art-info-bar-frame .art-scroll-frame .scroll-content {
+  padding-bottom: 85px;
+}
+
+.art-content .art-language-change-floating {
+  position: absolute;
+  right: 100px;
+  bottom: 12px;
+  z-index: 1200;
+  box-sizing: border-box;
+  width: 280px;
+  max-width: calc(100% - 30px);
+  margin: 0;
+  padding: 10px 12px 12px;
+  background: linear-gradient(159deg, rgba(5, 5, 11, 0.97) 0%, rgba(7, 7, 16, 0.97) 100%);
+  border: 1px solid rgba(0, 255, 173, 0.25);
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.art-content .art-language-change-floating label {
+  display: block;
+  margin: 0 0 8px;
+  color: #38ff63;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.art-content .art-language-change-floating #button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+}
+
+.art-content .art-language-change-floating #button button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  margin: 0;
+  padding: 6px 10px;
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.32);
+  border-radius: 7px;
+  font-size: 11px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.art-content .art-language-change-floating #button button:hover,
+.art-content .art-language-change-floating #button button:focus-visible {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+  box-shadow: inset 0 0 10px rgba(0, 255, 173, 0.08);
+  outline: none;
+}
+
+/* En pantallas pequeñas, mantener el selector dentro del área visible. */
+@media (max-width: 767px) {
+  .art-content .art-language-change-floating {
+    right: 12px;
+    bottom: 12px;
+    width: 250px;
+    max-width: calc(100% - 24px);
+  }
+}
+
+
+/* ==========================================================
+   V9 - SELECTOR DE IDIOMA FIJO EN LA ESQUINA INFERIOR DERECHA
+   Se ancla al viewport para evitar que aparezca arriba por
+   el contexto de posicionamiento del contenedor principal.
+   Conserva la estética oscura y verde de la versión anterior.
+   ========================================================== */
+.art-language-change-floating {
+  position: fixed !important;
+  top: auto !important;
+  right: 24px !important;
+  bottom: 18px !important;
+  left: auto !important;
+  z-index: 2000 !important;
+  box-sizing: border-box;
+  width: 280px;
+  max-width: calc(100vw - 32px);
+  margin: 0 !important;
+  padding: 10px 12px 12px;
+  background: linear-gradient(159deg, rgba(5, 5, 11, 0.97) 0%, rgba(7, 7, 16, 0.97) 100%);
+  border: 1px solid rgba(0, 255, 173, 0.25);
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.art-language-change-floating label {
+  display: block;
+  margin: 0 0 8px;
+  color: #38ff63;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.art-language-change-floating #button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+}
+
+.art-language-change-floating #button button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  margin: 0;
+  padding: 6px 10px;
+  color: #38ff63;
+  background: linear-gradient(159deg, #0d0e15 0%, #090a10 100%);
+  border: 1px solid rgba(0, 255, 173, 0.32);
+  border-radius: 7px;
+  font-size: 11px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.art-language-change-floating #button button:hover,
+.art-language-change-floating #button button:focus-visible {
+  color: #00ffad;
+  background: #11151a;
+  border-color: #00ffad;
+  box-shadow: inset 0 0 10px rgba(0, 255, 173, 0.08);
+  outline: none;
+}
+
+@media (max-width: 767px) {
+  .art-language-change-floating {
+    right: 12px !important;
+    bottom: 12px !important;
+    width: 250px;
+    max-width: calc(100vw - 24px);
+  }
+}
+
+
+/* ==========================================================
+   V10 - AJUSTE DE SIMETRIA DEL SELECTOR Y ALTURA DEL PERFIL
+   ========================================================== */
+
+/* El selector se ajusta al ancho real de sus tres botones:
+   conserva el tamaño de letra y de los botones, pero elimina
+   el espacio sobrante a la derecha para igualar ambos márgenes. */
+.art-language-change-floating {
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.art-language-change-floating #button {
+  width: max-content;
+  max-width: 100%;
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+
+/* En pantallas estrechas se permite que los botones se acomoden
+   en más de una fila para evitar que el selector salga del viewport. */
+@media (max-width: 420px) {
+  .art-language-change-floating {
+    width: max-content;
+    max-width: calc(100vw - 24px);
+  }
+
+  .art-language-change-floating #button {
+    flex-wrap: wrap;
+  }
+}
+
+/* La tarjeta superior del perfil termina en la línea indicada
+   en la captura; el contenido desplazable comienza más arriba. */
+.art-info-bar .art-header {
+  box-sizing: border-box;
+  height: 205px;
+}
