@@ -1,4 +1,9 @@
-{
+{  "navigation-Bar":{
+      "about-me":"Über mich",
+      "background":"Bildung",
+      "developments":"Entwicklungen",
+      "contact-me":"Kontakt mich"
+   },
   "profile":{
     "profession":"Softwareentwickler",
     "residence":"Residenz:",

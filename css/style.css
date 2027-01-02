@@ -3445,3 +3445,156 @@ footer {
   box-sizing: border-box;
   height: 205px;
 }
+
+
+/* ==========================================================
+   PORTFOLIO UI REFINEMENTS - 2027-01
+   ========================================================== */
+:root { color-scheme: only dark; }
+html { color-scheme: only dark; }
+
+/* Keep the existing dark palette when the browser/OS prefers light or dark. */
+.art-app, .art-app-wrapper, .art-app-container, .art-content,
+.art-info-bar, .art-menu-bar, .art-card, .art-a.art-card {
+  color-scheme: only dark;
+}
+/* Terminal prompt and blinking rectangular console cursor. */
+.art-section-title .art-title-frame h4::before {
+  content: ">:";
+  display: inline-block;
+  margin-right: 8px;
+  color: #00ffad;
+  font-weight: 700;
+}
+/* A subtle terminal cursor beside every main section heading. */
+.art-section-title .art-title-frame h4::after {
+  content: "_";
+  display: inline-block;
+  margin-left: 7px;
+  color: #00ffad;
+  font-weight: 700;
+  animation: art-terminal-cursor 1s steps(2, end) infinite;
+}
+@keyframes art-terminal-cursor {
+  0%, 48% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art-section-title .art-title-frame h4::after { animation: none; }
+}
+
+/* Unified neon edge for the main content cards. */
+.art-card {
+  border: 1px solid rgba(0, 255, 173, 0.38);
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.art-timeline-content.art-card,
+.art-a.art-card { border-color: rgba(0, 255, 173, 0.38); }
+
+/* Bring the profile data closer to the top/profile header to hint at scrolling. */
+.art-info-bar .art-scroll-frame { margin-top: -7px; }
+.art-info-bar .art-info-bar-frame .art-scroll-frame { padding-top: 0; }
+
+/* Social links: centered as a group, with consistent green/cyan iconography. */
+.art-social-card { padding: 22px 26px; }
+.art-contact-social-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+.art-contact-social-links li { margin: 0; padding: 0; }
+.art-contact-social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #38ff63;
+  text-decoration: none;
+  transition: color .2s ease, text-shadow .2s ease, transform .2s ease;
+}
+.art-contact-social-links a i {
+  color: #00ffad;
+  font-size: 19px;
+  width: 22px;
+  text-align: center;
+}
+.art-contact-social-links a:hover,
+.art-contact-social-links a:focus-visible {
+  color: #00ffad;
+  text-shadow: 0 0 8px rgba(0,255,173,.35);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+/* Contact form, visually integrated with the portfolio cards. */
+.art-contact-form-card { padding: 28px; }
+.art-contact-form .art-form-field input,
+.art-contact-form .art-form-field textarea {
+  border: 1px solid rgba(0,255,173,.25);
+  border-radius: 5px;
+  background: linear-gradient(159deg, #101119 0%, #090a10 100%);
+  color: #38ff63;
+}
+.art-contact-form .art-form-field input { padding-left: 62px; }
+.art-contact-form .art-form-field textarea {
+  border-left: 1px solid rgba(0,255,173,.25);
+  padding-left: 62px;
+  min-height: 150px;
+  resize: vertical;
+}
+.art-contact-form .art-form-field input:focus,
+.art-contact-form .art-form-field textarea:focus {
+  border-color: #00ffad;
+  box-shadow: 0 0 0 2px rgba(0,255,173,.08), 0 0 12px rgba(0,255,173,.08);
+}
+.art-contact-form label {
+  background: #0b0d13;
+  color: #00ffad;
+  border-right: 1px solid rgba(0,255,173,.2);
+  border-radius: 5px 0 0 5px;
+}
+.art-contact-form .art-input:focus + label,
+.art-contact-form .art-input.art-active + label {
+  background: #00ffad;
+  color: #08090d;
+}
+.art-contact-form .art-submit {
+  border: 1px solid rgba(0,255,173,.55);
+  border-radius: 8px;
+  color: #38ff63;
+  background: #0b0d13;
+  transition: .2s ease;
+}
+.art-contact-form .art-submit:hover,
+.art-contact-form .art-submit:focus-visible {
+  color: #08090d;
+  background: #00ffad;
+  outline: none;
+}
+.art-form-note { display: inline-block; margin: 12px 0 0 14px; color: #92929a; font-size: 11px; }
+.art-honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; opacity: 0 !important; }
+
+/* Reduce the visual jump of project descriptions on hover. */
+.art-grid .art-grid-item .art-item-description {
+  padding: 20px 22px;
+  max-height: 78%;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #00ffad #191923;
+  transition: transform .32s ease-in-out, opacity .32s ease-in-out;
+}
+.art-grid .art-grid-item .art-item-description h5 { margin-bottom: 10px; }
+.art-grid .art-grid-item .art-item-description .mb-15 { margin-bottom: 10px; }
+
+@media (max-width: 767px) {
+  .art-contact-form-card { padding: 18px; }
+  .art-contact-social-links { gap: 14px 18px; }
+  .art-form-note { display: block; margin: 10px 0 0; }
+}

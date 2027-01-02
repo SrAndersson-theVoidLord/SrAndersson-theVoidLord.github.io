@@ -5,7 +5,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <!-- color of address bar in mobile browser -->
-      <meta name="theme-color" content="#2B2B35">
+      <meta name="theme-color" content="#08090d">
+      <meta name="color-scheme" content="dark">
       <!-- favicon  -->
       <link rel="shortcut icon" href="https://i.postimg.cc/Vvb7NKRR/Logo-Cthulu-thumbnail.png" type="image/x-icon">
       <!-- bootstrap css -->
@@ -412,10 +413,10 @@
                         <!-- Main section navigation -->
                         <div class="container-fluid art-main-navigation-wrap">
                            <nav class="art-main-navigation" aria-label="Navegación principal">
-                              <a class="art-main-navigation-link" href="#about">Sobre mí</a>
-                              <a class="art-main-navigation-link" href="#background">Background</a>
-                              <a class="art-main-navigation-link" href="#dev">Desarrollos</a>
-                              <a class="art-main-navigation-link" href="#contact">Contacto</a>
+                              <a class="art-main-navigation-link" href="#about" data-section="navigation-Bar"data-value="about-me">Sobre mí</a>
+                              <a class="art-main-navigation-link" href="#background" data-section="navigation-Bar"data-value="background">Background</a>
+                              <a class="art-main-navigation-link" href="#dev" data-section="navigation-Bar"data-value="developments">Desarrollos</a>
+                              <a class="art-main-navigation-link" href="#contact" data-section="navigation-Bar"data-value="contact-me">Contáctame</a>
                            </nav>
                         </div>
                         <!-- Main section navigation end -->
@@ -551,7 +552,7 @@
                                              </div>
                                           </div>
                                           <p data-section="history"data-value="university-description">It took a little while than what I anticipated, as I was also working a part-time job while dealing with some family issues. During my time in the university i learned to code in C, C++, some C#, and a little bit of Java, as well as CSS and Javascript for the front-end webApps. I finally graduated as an Software Programmer Engineer in 2021.</p>
-                                          <a data-fancybox="diplome" href="files/certificate.jpg" class="art-link art-color-link art-w-chevron" data-section="history"data-value="certificate">Diplome</a>
+                                          <a data-fancybox="diplome-university" href="files/certificate.jpg" class="art-link art-color-link art-w-chevron" data-section="history"data-value="certificate">Diplome</a>
                                        </div>
                                     </div>
                                     <div class="art-timeline-item">
@@ -584,7 +585,7 @@
                                              </div>
                                           </div>
                                           <p data-section="history"data-value="selftaughtweb-description"></p>
-                                          <!--  <a data-fancybox="diplome" href="files/certificate.jpg" class="art-link art-color-link art-w-chevron">Licence</a>  -->
+                                          <!--  <a data-fancybox="diplome-university" href="files/certificate.jpg" class="art-link art-color-link art-w-chevron">Licence</a>  -->
                                        </div>
                                     </div>
                                     <div class="art-timeline-item">
@@ -601,8 +602,8 @@
                                              </div>
                                           </div>
                                           <p data-section="history"data-value="english-description">After 6 years of studying english I took the whole year to prepear for the final paper for the First certificate of English.</p>
-                                          <a data-fancybox="diplome" href="files/Titles/firstcertificate1.jpg" class="art-link art-color-link art-w-chevron" id="english_certificate" data-section="history"data-value="certificate">Certificate</a>
-                                          <a data-fancybox="diplome" href="files/Titles/firstcertificate2.jpg"></a>
+                                          <a data-fancybox="diplome-english" href="files/Titles/firstcertificate1.jpg" class="art-link art-color-link art-w-chevron" id="english_certificate" data-section="history"data-value="certificate">Certificate</a>
+                                          <a data-fancybox="diplome-english" href="files/Titles/firstcertificate2.jpg"></a>
                                        </div>
                                     </div>
                                     <div class="art-timeline-item">
@@ -619,10 +620,10 @@
                                              </div>
                                           </div>
                                           <p data-section="history"data-value="technician-description">Estudié en un secudario tecnico donde me recibi de tecnico electromecanico,en el mismo aprendi sobre Carpinteria, Electricidad, Programación de bajo nivel, Automatismos con PLC's, Diseño de planos a mano y con AutoCAD y CAD 3D, Manejo de torno paralelo,Fresa, Tornos  CNC y centro de mecanizado. Me recibí en 2015 ya que en argentina los técnicos hacen 1 año mas de secundario para terminar de especializarse profecionalmente.</p>
-                                          <a data-fancybox="diplome" href="files/Titles/tecnicoelectromecanico1.jpg" class="art-link art-color-link art-w-chevron" data-section="history"data-value="certificate">Certificate</a>
-                                          <a data-fancybox="diplome" href="files/Titles/tecnicoelectromecanico2.jpg"></a>
-                                          <a data-fancybox="diplome" href="files/Titles/tecnicoelectromecanico3.jpg" ></a>
-                                          <a data-fancybox="diplome" href="files/Titles/tecnicoelectromecanico4.jpg" ></a>
+                                          <a data-fancybox="diplome-technician" href="files/Titles/tecnicoelectromecanico1.jpg" class="art-link art-color-link art-w-chevron" data-section="history"data-value="certificate">Certificate</a>
+                                          <a data-fancybox="diplome-technician" href="files/Titles/tecnicoelectromecanico2.jpg"></a>
+                                          <a data-fancybox="diplome-technician" href="files/Titles/tecnicoelectromecanico3.jpg" ></a>
+                                          <a data-fancybox="diplome-technician" href="files/Titles/tecnicoelectromecanico4.jpg" ></a>
                                        </div>
                                     </div>
                                  </div>
@@ -1465,6 +1466,23 @@
                               <!-- col end -->
                               <!-- col -->
                               <div class="col-lg-12">
+                                 <!-- Contact form -->
+                                 <div class="art-section-title art-contact-form-title">
+                                    <div class="art-title-frame"><h4>Enviar un mensaje</h4></div>
+                                 </div>
+                                 <div class="art-a art-card art-contact-form-card">
+                                    <form id="portfolio-contact-form" class="art-contact-form" action="https://formsubmit.co/lucasnicolas.greco@gmail.com" method="POST">
+                                       <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portfolio">
+                                       <input type="hidden" name="_template" value="table">
+                                       <input type="hidden" name="_captcha" value="true">
+                                       <input type="text" name="_honey" class="art-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+                                       <div class="art-form-field"><input id="portfolio-name" name="name" class="art-input" type="text" placeholder="Tu nombre" autocomplete="name" required><label for="portfolio-name"><i class="fas fa-user" aria-hidden="true"></i></label></div>
+                                       <div class="art-form-field"><input id="portfolio-email" name="email" class="art-input" type="email" placeholder="Tu correo electrónico" autocomplete="email" required><label for="portfolio-email"><i class="fas fa-at" aria-hidden="true"></i></label></div>
+                                       <div class="art-form-field"><textarea id="portfolio-message" name="message" class="art-input" placeholder="Escribí tu mensaje..." required></textarea><label for="portfolio-message"><i class="far fa-envelope" aria-hidden="true"></i></label></div>
+                                       <div class="art-submit-frame"><button class="art-btn art-btn-md art-submit" type="submit"><span>Enviar mensaje</span></button><p class="art-form-note" role="status" aria-live="polite">Se abrirá el servicio de envío para procesar tu mensaje.</p></div>
+                                    </form>
+                                 </div>
+                                 <!-- contact form frame end -->
                                  <!-- section title -->
                                  <div class="art-section-title">
                                     <!-- title frame -->
@@ -1476,24 +1494,14 @@
                                  </div>
                                  <!-- section title end -->
                                  <!-- contact form frame -->
-                                 <div class="art-a art-card">
-                                    <ul >
-                                       <a href="https://www.linkedin.com/in/lucas-greco-8921ab167/" target="_blank">
-                                       <img src="img/logo-linkedin.svg" alt="Icon"width="24" height="24" />  LinkedIn   |
-                                       </a>
-                                       <a href="mailto:lucasnicolas.greco@gmail.com" target="_blank">
-                                       <img src="img/mail-outline.svg" alt="Icon" width="24" height="24"/>  Gmail   |
-                                       </a>
-                                       <a href="https://github.com/SrAndersson-theVoidLord" target="_blank">
-                                       <img src="img/code-slash-outline.svg" alt="Icon" width="24" height="24"/>   Github   |
-                                       </a>
-                                       <a href="https://wa.me/5491164108757"
-                                       target="_blank">
-                                          <img src="img/Contact/w.png" alt="Icon" width="24" height="24"/>  Whatsapp 
-                                          </a>
+                                 <div class="art-a art-card art-social-card">
+                                    <ul class="art-contact-social-links" aria-label="Redes sociales">
+                                       <li><a href="https://www.linkedin.com/in/lucas-greco-8921ab167/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a></li>
+                                       <li><a href="mailto:lucasnicolas.greco@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>Gmail</span></a></li>
+                                       <li><a href="https://github.com/SrAndersson-theVoidLord" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
+                                       <li><a href="https://wa.me/5491164108757" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a></li>
                                     </ul>
                                  </div>
-                                 <!-- contact form frame end -->
                               </div>
                               <!-- col end -->
                            </div>

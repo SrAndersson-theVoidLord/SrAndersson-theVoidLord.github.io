@@ -1,4 +1,10 @@
 {
+   "navigation-Bar":{
+      "about-me":"Sobre mí",
+      "background":"Background",
+      "developments":"Desarrollos",
+      "contact-me":"Contáctame"
+   },
   "profile":{
      "profession":"Desarrollador<br>Técnico programador",
      "residence":"Residencia:",

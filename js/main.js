@@ -572,7 +572,7 @@ $(function() {
     ],
   });
 
-  $('[data-fancybox="diplome"]').fancybox({
+  $('[data-fancybox^="diplome-"]').fancybox({
     animationEffect: "zoom-in-out",
     animationDuration: 600,
     transitionDuration: 1200,
@@ -822,7 +822,7 @@ $(function() {
       ],
     });
 
-    $('[data-fancybox="diplome"]').fancybox({
+    $('[data-fancybox^="diplome-"]').fancybox({
       animationEffect: "zoom-in-out",
       animationDuration: 600,
       transitionDuration: 1200,
